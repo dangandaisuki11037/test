@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>나의 웹사이트</title>
 <style data-studio="css">
-:root{--st-accent:#ff5e5b}
+:root{--st-accent:#91582b}
 .st-nav{position:sticky;top:0;z-index:50;width:100%;box-sizing:border-box;background:#fff;background:rgba(255,255,255,.93);backdrop-filter:blur(6px);border-bottom:1px solid rgba(0,0,0,.08)}
 .st-nav-in{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding:10px 12px;max-width:960px;margin:0 auto}
 .st-nav-a{display:inline-block;padding:8px 14px;border-radius:999px;text-decoration:none;color:#333;font-weight:700;font-size:15px;line-height:1.2}
@@ -161,6 +161,14 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 </style>
 </head>
 <body class="tp-retro">
+<nav class="st-nav" data-studio="nav">
+  <div class="st-nav-in">
+    <a class="st-nav-a is-on" href="index.html">홈</a>
+    <a class="st-nav-a" href="list.html">취미 목록</a>
+    <a class="st-nav-a" href="interest.html">내 취미 등록</a>
+  </div>
+</nav>
+
 <main style="background-color: rgb(244, 211, 78); color: rgb(145, 88, 43); position: relative; left: 0%; top: 0px; z-index: 5;">
 <section class="st-hero" style="position: relative; left: 0%; top: 30px; z-index: 5; background-color: rgb(255, 245, 205); color: rgb(0, 0, 0);">
 <div class="st-dset">
@@ -168,41 +176,25 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
   
   
   
-</div><h1 class="st-h" style="padding: 0px; border-radius: 999px; border-style: double; border-width: 8px; color: rgb(220, 25, 45);">취미생활 추천 사이트</h1>
+</div><h1 class="st-h" style="padding: 8px; border-radius: 999px; border-style: double; border-width: 8px; color: rgb(220, 25, 45);">취미-ON!</h1>
 
 
 </section>
-<hr class="st-hr" style="position: relative; left: -1.6%; top: 2px; z-index: 5; border-radius: 20px; max-width: 100%; width: 25%;">
-<form class="st-sec st-dform" data-st="dform" data-tab="내 데이터" data-api="https://script.google.com/macros/s/AKfycbz_kNvo0KjfbSir9ZS5eTLTZrM7jOWMMWO8aMTTTcXiOdc6u4165nMRTeOS0zcN6HMTbA/exec" data-st-in="up">
-  <h2 class="st-h">기록하기</h2>
-  <label class="st-fl"><span>작성자명(익명O)</span><input name="작성자명(익명O)" required="" placeholder="예:홍길동, 민태리, 기타히어로 등..." type="text" maxlength="100"></label>
-  <label class="st-fl"><span>취미</span><input name="취미" required="" placeholder="예:애니 감상" type="text" maxlength="100"></label>
-  
-  <label class="st-fl"><span>취미 내용</span><textarea name="취미 내용" placeholder="예:다양한 장르의 애니메이션을 통해 개성있는 인물, 연출 등을 감상한다" maxlength="500"></textarea></label>
-  <label class="st-fl"><span>꿀팁</span><textarea name="꿀팁" placeholder="예:작품의 메시지 또는 인물 심리, 서사, 복선 등을 분석하며 감상한다" maxlength="500"></textarea></label>
-  <div class="st-fl" role="radiogroup" aria-label="카테고리" data-kind="chips" style="color: rgb(151, 88, 43);">
-    <span>카테고리</span>
-    <div class="st-rg">
-      <label><input type="radio" name="카테고리" value="스포츠" required=""><span style="color: rgb(151, 88, 43); font-weight: 700;">스포츠</span></label>
-      <label><input type="radio" name="카테고리" value="무술" required=""><span style="color: rgb(151, 88, 43); font-weight: 700;">무술</span></label>
-      <label><input type="radio" name="카테고리" value="관람&amp;감상" required=""><span style="color: rgb(151, 88, 43); font-weight: 700;">관람&amp;감상</span></label>
-      <label><input type="radio" name="카테고리" value="사교" required=""><span style="color: rgb(151, 88, 43); font-weight: 700;">사교</span></label>
-      <label><input type="radio" name="카테고리" value="쇼핑" required=""><span style="color: rgb(151, 88, 43); font-weight: 700;">쇼핑</span></label>
-      <label><input type="radio" name="카테고리" value="수집" required=""><span style="color: rgb(151, 88, 43); font-weight: 700;">수집</span></label>
-      <label><input type="radio" name="카테고리" value="게임" required=""><span style="color: rgb(151, 88, 43); font-weight: 700;">게임</span></label>
-      <label><input type="radio" name="카테고리" value="창작" required=""><span style="color: rgb(151, 88, 43); font-weight: 700;">창작</span></label>
-      <label><input type="radio" name="카테고리" value="기타" required=""><span style="color: rgb(151, 88, 43); font-weight: 700;">기타</span></label>
-    </div>
-  </div><button class="st-btn st-sub" type="submit" style="background-color: rgb(151, 88, 43); color: rgb(151, 88, 43);">저장하기</button>
-  <p class="st-fmsg" aria-live="polite"></p>
-</form>
-<section class="st-sec st-dlist" data-st="dlist" data-tab="내 데이터" data-api="https://script.google.com/macros/s/AKfycbz_kNvo0KjfbSir9ZS5eTLTZrM7jOWMMWO8aMTTTcXiOdc6u4165nMRTeOS0zcN6HMTbA/exec" data-show="작성자명(익명O),취미,취미 내용,꿀팁,카테고리,createdAt" data-view="card" data-sort="createdAt" data-desc="1" data-limit="5" data-st-in="up" style="color: rgb(0, 0, 0);">
+<footer class="st-foot" style="color: rgb(244, 211, 78);">© 2026 내 이름 · 소프트웨어와 생활</footer>
+<p class="st-p" style="font-size: 17px; font-weight: 700; padding: 16px; text-align: center;">여러 사람이 취미 정보를 등록하고 함께 공유하는 공간</p>
+<hr class="st-hr" style="position: relative; left: -0.1%; top: -20px; z-index: 5; border-radius: 20px; max-width: 100%; width: 100%; text-align: center;">
+
+
+
+<section class="st-sec st-dlist" data-st="dlist" data-tab="test" data-api="https://script.google.com/macros/s/AKfycbz_kNvo0KjfbSir9ZS5eTLTZrM7jOWMMWO8aMTTTcXiOdc6u4165nMRTeOS0zcN6HMTbA/exec" data-show="작성자명(익명O),취미,취미 내용,꿀팁,카테고리,createdAt" data-view="card" data-sort="createdAt" data-desc="1" data-limit="5" data-st-in="up" style="color: rgb(0, 0, 0);">
   <div class="st-dl-top">
-    <h2 class="st-h" style="color: rgb(151, 88, 43);">기록 목록</h2>
+    <h2 class="st-h" style="color: rgb(151, 88, 43);">최근 등록된 취미</h2>
     <button class="st-dl-rf" type="button" style="color: rgb(255, 255, 255); background-color: rgb(151, 88, 43);">↻ 새로고침</button>
   </div>
   <div class="st-dl-out" aria-live="polite" style="color: rgb(151, 88, 43);"></div>
 </section>
+<footer class="st-foot">© 2026 20705김동현 · 소프트웨어와 생활</footer>
+
 
 
 
@@ -467,4 +459,3 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
   })();
 </script>
 </body></html>
-
