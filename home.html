@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>취미 목록</title>
 <style data-studio="css">
-:root{--st-accent:#ff5e5b}
+:root{--st-accent:#91582b}
 .st-nav{position:sticky;top:0;z-index:50;width:100%;box-sizing:border-box;background:#fff;background:rgba(255,255,255,.93);backdrop-filter:blur(6px);border-bottom:1px solid rgba(0,0,0,.08)}
 .st-nav-in{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding:10px 12px;max-width:960px;margin:0 auto}
 .st-nav-a{display:inline-block;padding:8px 14px;border-radius:999px;text-decoration:none;color:#333;font-weight:700;font-size:15px;line-height:1.2}
@@ -161,12 +161,20 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 </style>
 </head>
 <body class="tp-retro">
-<main style="position: relative; left: 0%; top: 0px; z-index: 5;">
-  <h1 class="st-h" style="color: rgb(220, 25, 45); font-size: 2.2rem; position: relative; left: 2.1%; top: 10px; z-index: 5;">취미 목록</h1>
+<nav class="st-nav" data-studio="nav">
+  <div class="st-nav-in">
+    <a class="st-nav-a" href="index.html">홈</a>
+    <a class="st-nav-a is-on" href="list.html">취미 목록</a>
+    <a class="st-nav-a" href="interest.html">내 취미 등록</a>
+  </div>
+</nav>
+
+<main style="position: relative; left: 0%; top: 0px; z-index: 5; background-color: rgb(244, 211, 78);">
+  <h1 class="st-h" style="color: rgb(220, 25, 45); font-size: 2.2rem; position: relative; left: 2.1%; top: 23px; z-index: 5;">등록된 취미 목록</h1>
   
-  <section class="st-sec st-dlist" data-st="dlist" data-tab="내 데이터" data-api="https://script.google.com/macros/s/AKfycbz_kNvo0KjfbSir9ZS5eTLTZrM7jOWMMWO8aMTTTcXiOdc6u4165nMRTeOS0zcN6HMTbA/exec" data-show="작성자명(익명O),취미,취미 내용,꿀팁,카테고리,createdAt" data-view="card" data-sort="createdAt" data-desc="1" data-limit="20" data-search="" data-filter="카테고리">
-    <div class="st-dl-top">
-      <h2 class="st-h" style="font-size: 30px; font-weight: 400;">기록 목록</h2>
+  <section class="st-sec st-dlist" data-st="dlist" data-tab="test" data-api="https://script.google.com/macros/s/AKfycbz_kNvo0KjfbSir9ZS5eTLTZrM7jOWMMWO8aMTTTcXiOdc6u4165nMRTeOS0zcN6HMTbA/exec" data-show="작성자명(익명O),취미,취미 내용,꿀팁,카테고리,createdAt" data-view="card" data-sort="createdAt" data-desc="1" data-limit="20" data-search="" data-filter="카테고리">
+    <div class="st-dl-top" style="color: rgb(151, 88, 43);">
+      <h2 class="st-h" style="font-size: 30px; font-weight: 400; color: rgb(151, 88, 43);">취미 목록</h2>
       <button class="st-dl-rf" type="button">↻ 새로고침</button>
     </div>
     <div class="st-dl-out" aria-live="polite"></div>
